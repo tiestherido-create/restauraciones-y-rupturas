@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fray Alonso de Molina, el primer gran filólogo novohispano — Restauraciones y Rupturas</title>
+<meta name="description" content="Un huérfano de padre llega niño a la Nueva España, aprende náhuatl jugando con niños nahuas y se vuelve lingüista: la historia de Alonso de Molina.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Restauraciones y Rupturas">
+<meta property="og:title" content="Fray Alonso de Molina, el primer gran filólogo novohispano">
+<meta property="og:description" content="Un huérfano de padre llega niño a la Nueva España, aprende náhuatl jugando con niños nahuas y se vuelve lingüista: la historia de Alonso de Molina.">
+<meta property="og:url" content="https://tiestherido-create.github.io/restauraciones-y-rupturas/molina.html">
+<meta property="og:image" content="https://tiestherido-create.github.io/restauraciones-y-rupturas/molina.jpg">
+<meta property="og:image:alt" content="Fray Alonso de Molina, el primer gran filólogo novohispano">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tiestherido-create.github.io/restauraciones-y-rupturas/molina.jpg">
+<style>
+  :root{
+    --paper:#FDFCF9; --surface:#FFFFFF; --ink:#17233B; --ink-soft:#3D4A63;
+    --muted:#6B768C; --line:#E4DECF; --line-strong:#CBC2AB;
+    --navy:#0F2340; --navy-deep:#0A1930; --burgundy:#7A1E2B; --burgundy-soft:#F6E9EA;
+    --gold:#A9853E; --gold-soft:#F3ECDC;
+    --shadow:0 18px 44px rgba(15,35,64,.12);
+    color-scheme:light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#0D1524; --surface:#131E33; --ink:#EDE9DE; --ink-soft:#C6CBD8;
+      --muted:#98A2B5; --line:#26334D; --line-strong:#3A4A6B;
+      --navy:#0A1930; --navy-deep:#060F1E; --burgundy:#D98A94; --burgundy-soft:#2A1A22;
+      --gold:#D3AF6A; --gold-soft:#231E12;
+      --shadow:0 18px 44px rgba(0,0,0,.45);
+      color-scheme:dark;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important; animation:none!important} }
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:"Source Serif 4",Georgia,serif;font-size:17px;line-height:1.6}
+  button,[role="button"],select,summary,a,input:not([type="checkbox"]){min-height:2.25rem}
+  a{color:inherit}
+  img{max-width:100%;display:block}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  .cat{font-family:"Archivo",system-ui,sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--burgundy)}
+  .cat.navy{color:var(--navy)} @media(prefers-color-scheme:dark){.cat.navy{color:var(--gold)}}
+  .byline{font-family:"Archivo",sans-serif;font-size:.8rem;color:var(--muted)}
+  .byline b{color:var(--ink);text-transform:uppercase;letter-spacing:.06em}
+
+  /* Utility bar */
+  .util{border-bottom:1px solid var(--line);font-family:"Archivo",system-ui,sans-serif;font-size:.78rem}
+  .util .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+  .util nav{display:flex;gap:4px;flex-wrap:wrap}
+  .util nav a{text-decoration:none;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:.72rem;padding:9px 10px;color:var(--ink);display:inline-flex;align-items:center}
+  .util nav a:hover{color:var(--burgundy)}
+  .util .date{color:var(--muted);text-transform:capitalize}
+
+  /* Masthead */
+  .masthead{text-align:center;padding:30px 20px 18px;border-bottom:3px double var(--line-strong)}
+  .masthead a{text-decoration:none}
+  .masthead .over{font-family:"Archivo",system-ui,sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .masthead h1{font-family:"Playfair Display",Georgia,serif;font-weight:900;font-size:clamp(2.4rem,8.5vw,5.2rem);line-height:.98;margin:10px 0 8px;letter-spacing:.01em}
+  .masthead h1 .amp{color:var(--burgundy);font-weight:500;font-style:italic;font-size:.62em;vertical-align:.12em}
+  .masthead .tag{font-style:italic;font-size:clamp(1rem,2.4vw,1.2rem);color:var(--ink-soft);margin:0}
+  .masthead .meta{margin-top:12px;font-family:"Archivo",system-ui,sans-serif;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+  .masthead .meta b{color:var(--burgundy);font-weight:800}
+
+  /* Section nav */
+  .secnav{position:sticky;top:0;z-index:40;background:var(--paper);border-bottom:1px solid var(--line)}
+  .secnav .wrap{display:flex;gap:2px;flex-wrap:wrap;padding-top:4px;padding-bottom:4px}
+  .secnav a{flex:0 0 auto;padding:10px 14px;font-size:.8rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);text-decoration:none;font-family:"Archivo",system-ui,sans-serif;border-bottom:3px solid transparent;display:inline-flex;align-items:center}
+  .secnav a:hover{color:var(--burgundy)}
+  .secnav a.active{color:var(--burgundy);border-bottom-color:var(--burgundy)}
+  @media (max-width:680px){ .secnav a{padding:9px 10px} }
+
+  /* Hero */
+  .hero{display:grid;grid-template-columns:1.25fr 1fr;gap:0;border:1px solid var(--line);background:var(--surface)}
+  .hero figure{margin:0;min-height:320px}
+  .hero figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+  .hero .txt{padding:38px 36px;display:flex;flex-direction:column;justify-content:center}
+  .hero h2{font-family:"Playfair Display",serif;font-weight:800;font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.08;margin:10px 0 14px}
+  .hero h2 a{text-decoration:none} .hero h2 a:hover{color:var(--burgundy)}
+  .hero p{color:var(--ink-soft);font-size:1.08rem;margin:0 0 18px}
+  .btn{border:1px solid var(--navy);background:var(--navy);color:#F5F1E6;padding:10px 18px;font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border-radius:3px;text-decoration:none;display:inline-flex;align-items:center;min-height:2.5rem;font-family:"Archivo",system-ui,sans-serif}
+  .btn:hover{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
+  .btn.ghost{background:none;color:var(--ink);border-color:var(--line-strong)}
+  .btn.ghost:hover{color:var(--burgundy);border-color:var(--burgundy)}
+  @media(prefers-color-scheme:dark){.btn{border-color:var(--gold);background:var(--gold);color:#131313}.btn.ghost{background:none;color:var(--ink)}}
+  .actions{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+
+  /* Cards */
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding:30px 0 6px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+  .card figure{margin:0}
+  .card figure img{width:100%;aspect-ratio:16/9;object-fit:cover}
+  .card .body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-family:"Playfair Display",serif;font-size:1.45rem;line-height:1.15;margin:2px 0;font-weight:700}
+  .card h3 a{text-decoration:none}.card h3 a:hover{color:var(--burgundy)}
+  .card p{margin:0;color:var(--ink-soft);font-size:.98rem}
+  .card .foot{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+  .readlink{font-family:"Archivo",sans-serif;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--burgundy);text-decoration:none;display:inline-flex;align-items:center;padding:8px 2px}
+  .readlink:hover{text-decoration:underline}
+  .permalink{font-family:"Archivo",sans-serif;font-size:.72rem;color:var(--muted);word-break:break-all}
+  .permalink a{color:var(--muted);text-decoration:none}
+  .permalink a:hover{color:var(--burgundy);text-decoration:underline}
+
+  /* Manifesto */
+  .manifesto{background:var(--navy);color:#EDE9DE;margin:40px 0 0}
+  @media(prefers-color-scheme:dark){.manifesto{background:var(--navy-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}}
+  .manifesto .wrap{padding-top:44px;padding-bottom:44px}
+  .manifesto .cat{color:var(--gold)}
+  .manifesto h2{font-family:"Playfair Display",serif;font-size:clamp(1.8rem,4vw,2.6rem);margin:8px 0 10px;font-weight:800;line-height:1.1}
+  .manifesto .lead{max-width:760px;color:#C9D2E2;font-size:1.06rem;margin:0 0 28px}
+  .principles{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14)}
+  .principle{background:var(--navy);padding:22px}
+  @media(prefers-color-scheme:dark){.principle{background:var(--navy-deep)}}
+  .principle .num{font-family:"Playfair Display",serif;font-style:italic;color:var(--gold);font-size:1.3rem}
+  .principle h3{font-family:"Archivo",sans-serif;font-size:.92rem;letter-spacing:.05em;text-transform:uppercase;margin:6px 0 8px;color:#fff}
+  .principle p{margin:0;font-size:.94rem;color:#C9D2E2;line-height:1.55}
+  .manifesto .not{margin-top:24px;font-style:italic;color:#E7DFC8;border-left:3px solid var(--gold);padding-left:16px;max-width:820px}
+
+  /* Section heads + grid */
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;margin:44px 0 18px;border-bottom:2px solid var(--ink);padding-bottom:8px}
+  .sec-head h2{font-family:"Playfair Display",serif;font-size:clamp(1.5rem,3.4vw,2rem);margin:0;font-weight:800}
+  .sec-head span{font-family:"Archivo",sans-serif;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .grid .card h3{font-size:1.28rem}
+  .filters{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 20px}
+  .filters a{font-family:"Archivo",sans-serif;font-size:.76rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;padding:9px 14px;border:1px solid var(--line-strong);border-radius:999px;color:var(--ink-soft);display:inline-flex;align-items:center}
+  .filters a:hover{border-color:var(--burgundy);color:var(--burgundy)}
+  .filters a.active{background:var(--burgundy);border-color:var(--burgundy);color:#fff}
+  .searchrow{display:flex;gap:10px;align-items:center;margin:0 0 20px;flex-wrap:wrap}
+  .searchrow input{flex:1;min-width:220px;font-family:"Source Serif 4",serif;font-size:1.02rem;padding:10px 14px;border:1px solid var(--line-strong);border-radius:4px;background:var(--surface);color:var(--ink)}
+  .searchrow .hint{font-family:"Archivo",sans-serif;font-size:.78rem;color:var(--muted)}
+  .empty{display:none;border:1px dashed var(--line-strong);border-radius:6px;padding:28px;text-align:center;color:var(--muted);font-style:italic}
+  .empty.show{display:block}
+
+  /* Recomendaciones teaser + page */
+  .rec-card{border-top:4px solid var(--burgundy);background:var(--surface);border-left:1px solid var(--line);border-right:1px solid var(--line);border-bottom:1px solid var(--line);border-radius:0 0 6px 6px;padding:26px;margin-bottom:22px}
+  .rec-card blockquote{margin:10px 0;font-family:"Playfair Display",serif;font-size:clamp(1.35rem,3vw,1.8rem);line-height:1.25;font-weight:700}
+  .rec-card p{color:var(--ink-soft);margin:0 0 12px}
+  .pagehead{max-width:820px;margin:0 auto;padding:38px 20px 6px;text-align:center}
+  .pagehead h2{font-family:"Playfair Display",serif;font-size:clamp(2rem,5vw,3rem);line-height:1.05;margin:10px 0 12px;font-weight:900}
+  .pagehead p{color:var(--ink-soft);font-size:1.08rem;margin:0 auto;max-width:60ch}
+  .rec-list{max-width:820px;margin:26px auto 0;padding:0 20px}
+
+  /* Firmas */
+  .firmas{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .firma{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px}
+  .firma .ini{flex:0 0 auto;width:52px;height:52px;border-radius:50%;background:var(--navy);color:#F3EEDF;display:flex;align-items:center;justify-content:center;font-family:"Playfair Display",serif;font-weight:800;font-size:1.05rem}
+  .firma:nth-child(even) .ini{background:var(--burgundy);color:#fff}
+  .firma h3{margin:0;font-size:1.05rem;font-family:"Source Serif 4",serif}
+  .firma .role{font-family:"Archivo",sans-serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--burgundy);margin:2px 0 6px}
+  .firma p{margin:0;font-size:.9rem;color:var(--ink-soft);line-height:1.5}
+
+  /* About */
+  .about{max-width:820px;margin:0 auto}
+  .about .box{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:28px}
+  .about h2{font-family:"Playfair Display",serif;margin:6px 0 12px;font-size:1.7rem}
+  .about p{color:var(--ink-soft);margin:0 0 12px}
+  .about .dir{font-family:"Archivo",sans-serif;font-size:.84rem;border-top:1px solid var(--line);padding-top:14px;margin-top:16px}
+  .about .dir b{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+
+  footer{margin-top:56px;background:var(--navy-deep);color:#C9D2E2}
+  footer .wrap{padding-top:36px;padding-bottom:30px}
+  footer .f-title{font-family:"Playfair Display",serif;color:#F3EEDF;font-size:1.6rem;font-weight:900}
+  footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:28px;margin-top:18px}
+  footer h4{font-family:"Archivo",sans-serif;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer li{margin:4px 0}
+  footer a{text-decoration:none;font-size:.94rem;display:inline-flex;align-items:center;padding:2px 0} footer a:hover{color:#fff;text-decoration:underline}
+  footer .fine{border-top:1px solid rgba(255,255,255,.15);margin-top:26px;padding-top:16px;font-family:"Archivo",sans-serif;font-size:.76rem;color:#8E9BB3;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+  /* Article page */
+  .art-wrap{max-width:780px;margin:0 auto;padding:34px 20px 0}
+  .crumbs{font-family:"Archivo",sans-serif;font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+  .crumbs a{text-decoration:none;display:inline-flex;align-items:center;padding:6px 0}
+  .crumbs a:hover{color:var(--burgundy)}
+  .art-wrap h1{font-family:"Playfair Display",serif;font-size:clamp(2rem,5.4vw,3.1rem);line-height:1.08;margin:10px 0 14px;font-weight:900}
+  .art-wrap .deck{font-size:1.18rem;font-style:italic;color:var(--ink-soft);margin:0 0 18px;line-height:1.55}
+  .art-wrap figure{margin:24px 0 28px}
+  .art-wrap figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:4px}
+  .art-wrap figure figcaption{font-family:"Archivo",sans-serif;font-size:.76rem;color:var(--muted);margin-top:8px}
+  .rbody p{margin:0 0 16px;font-size:1.08rem;line-height:1.78}
+  .rbody p:first-of-type::first-letter{font-family:"Playfair Display",serif;font-size:3.1em;float:left;line-height:.82;padding:4px 10px 0 0;color:var(--burgundy);font-weight:900}
+  .rbody h3{font-family:"Archivo",system-ui,sans-serif;font-size:.92rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--burgundy);margin:30px 0 12px}
+  .rbody ul.art-list{margin:0 0 18px;padding:0;list-style:none}
+  .rbody ul.art-list li{margin:0 0 12px;padding-left:18px;position:relative;font-size:1.03rem;line-height:1.65}
+  .rbody ul.art-list li::before{content:"";position:absolute;left:0;top:.62em;width:7px;height:7px;background:var(--gold);border-radius:50%}
+  .rbody a{color:var(--burgundy);text-decoration:underline;text-underline-offset:3px}
+  .rbody a:hover{color:var(--navy)}
+  .pullquote{margin:30px 0;padding:4px 0 4px 20px;border-left:3px solid var(--gold);font-family:"Playfair Display",serif;font-size:1.4rem;line-height:1.35;font-style:italic}
+  .tbl-wrap{margin:6px 0 22px;border:1px solid var(--line-strong);border-radius:6px;overflow:hidden}
+  .art-table{width:100%;border-collapse:collapse;font-family:"Archivo",system-ui,sans-serif;font-size:.86rem;line-height:1.5}
+  .art-table th{background:var(--navy);color:#F3EEDF;text-align:left;padding:10px 12px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;vertical-align:top}
+  @media(prefers-color-scheme:dark){.art-table th{background:var(--navy-deep);color:var(--gold)}}
+  .art-table td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;color:var(--ink-soft)}
+  .art-table td b,.art-table td strong{color:var(--ink)}
+  .art-table tr td:first-child{font-weight:700;color:var(--ink);white-space:nowrap}
+  @media (max-width:680px){
+    .art-table,.art-table tbody,.art-table tr,.art-table td{display:block;width:100%}
+    .art-table thead{display:none}
+    .art-table tr{border-top:1px solid var(--line-strong);padding:8px 0}
+    .art-table tr:first-child{border-top:0}
+    .art-table td{border-top:0;padding:3px 14px}
+    .art-table tr td:first-child{font-family:"Playfair Display",serif;font-size:1.05rem;color:var(--burgundy);padding-top:6px;white-space:normal}
+  }
+  .art-foot{border-top:1px solid var(--line);margin-top:30px;padding-top:18px}
+  .art-foot .permalink{font-size:.8rem}
+  .prevnext{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+  .prevnext a{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:18px 20px;text-decoration:none;display:block}
+  .prevnext a:hover{border-color:var(--burgundy)}
+  .prevnext .dir{font-family:"Archivo",sans-serif;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--burgundy);display:block;margin-bottom:6px}
+  .prevnext .t{font-family:"Playfair Display",serif;font-size:1.12rem;font-weight:700;line-height:1.25;display:block}
+  .prevnext .next{text-align:right}
+  .prevnext .only{grid-column:1/-1}
+  .more{max-width:1180px;margin:0 auto;padding:0 20px}
+
+  @media (max-width:960px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .principles{grid-template-columns:repeat(2,1fr)}
+    .firmas{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:680px){
+    .hero{grid-template-columns:1fr}
+    .hero .txt{padding:26px 22px 30px}
+    .duo,.grid,.firmas{grid-template-columns:1fr}
+    .principles{grid-template-columns:1fr}
+    .prevnext{grid-template-columns:1fr}
+    .prevnext .next{text-align:left}
+    footer .cols{grid-template-columns:1fr}
+    .util .date{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="util"><div class="wrap"><span class="date">Diciembre de 2026 · Ciudad de México</span><nav aria-label="La revista"><a href="index.html">Portada</a><a href="recomendaciones.html">Recomendaciones</a><a href="quienes-somos.html">Quiénes somos</a></nav></div></div>
+<header class="masthead"><div class="over">Revista de pensamiento · Edición fundacional</div><h1><a href="index.html">Restauraciones <span class="amp">y</span> Rupturas</a></h1><p class="tag">Diórtosis: crítica y rectificación del presente.</p><div class="meta"><span><b>Nº 1</b> · Diciembre 2026</span></div></header>
+<nav class="secnav" aria-label="Secciones"><div class="wrap" id="secNav"><a href="index.html">Belleza</a><a href="index.html">Historia</a><a href="index.html">Filosofía</a><a href="index.html">Educación</a><a href="index.html">Economía</a><a href="index.html">Política</a><a href="recomendaciones.html">Recomendaciones</a></div></nav>
+<main><article class="art-wrap"><nav class="crumbs" aria-label="Ruta"><a href="index.html">Portada</a> <span>·</span> <a href="index.html">Historia</a> <span>·</span> <span>Nº 1 · Diciembre de 2026</span></nav><span class="cat">Historia</span><h1>Fray Alonso de Molina, el primer gran filólogo novohispano</h1><p class="deck">Un huérfano de padre llega niño a la Nueva España, aprende náhuatl jugando con niños nahuas y se vuelve lingüista: la historia de Alonso de Molina.</p><div class="byline"><b>Gonzalo Peña</b> · 9 min de lectura</div><figure><img src="molina.jpg" alt="Grabado de una biblioteca clásica con estanterías de madera y una lámpara encendida"><figcaption>Grabado de una biblioteca clásica con estanterías de madera y una lámpara encendida</figcaption></figure><div class="rbody"><p>En 1523 llegaron los franciscanos a la Nueva España y se toparon con el reto de aprender náhuatl. Pedro de Gante, Juan de Tecto y Juan de Ayora pensaron que con los niños el camino sería más sencillo, y entre ellos hallaron por fortuna a uno que hablaba náhuatl y español: un huérfano de padre llamado Alonso. Este niño tenía alrededor de doce años y había llegado en 1522. Los frailes hablaron con su madre y le pidieron que su hijo les ayudara a entender la lengua; ella permitió que el niño quedara bajo la protección de los franciscanos.</p><p>Bajo esa protección, este niño creció entre niños nahuas: jugaba con ellos cada día, escuchaba sus palabras en el juego y respondía en las dos lenguas. Así, en la calle y en el patio, el náhuatl se le hizo lengua propia. Con los años entró en la orden franciscana y predicó la fe que aprendió a predicar. De ese aprendizaje salieron sus libros: el <a href='https://www.cervantesvirtual.com/portales/lorenzo_hervas_y_panduro/obras/autor/molina-alonso-de-ofm-1514-1585-11184' target='_blank' rel='noopener'><i>Vocabulario en lengua castellana y mexicana</i></a>, publicado en 1555 y ampliado en 1571, y el <a href='https://www.cervantesvirtual.com/obra/arte-de-la-lengua-mexicana-y-castellana--0/' target='_blank' rel='noopener'><i>Arte de la lengua mexicana y castellana</i></a>, de 1571. Su ventaja sobre otros lingüistas de su tiempo está en ese origen: aprendió la lengua siendo niño entre niños, y llegó a la gramática con las palabras ya en el oído.</p><p>Entre el juego de la infancia y la gramática de la madurez hay una sola historia: la de un niño que se vuelve lingüista por convivencia, de forma natural y orgánica. Niños españoles y niños nahuas compartían palabras cada día, y de ese trato nació un interés intercultural. La infancia de este niño muestra juego, amistad y estudio: la convivencia que hizo posible su obra.</p><p>La historia de Molina enseña que un niño puede convivir con el otro de manera natural, incluso sin compartir el mismo idioma. Esa convivencia desmiente la leyenda negra novohispana, con su relato de un genocidio imaginario, una esclavitud absoluta y una destrucción inexistente de las lenguas yutoaztecas. El gobierno actual, sostenido por la hegemonía cultural de izquierdas, aplica el modelo contrario. Sus programas educativos buscan la desintegración: separan a los niños hispanoparlantes de los niños cuya lengua materna es alguna lengua mesoamericana, incentivan las identidades étnicas y apoyan el aislamiento de las poblaciones indígenas. México necesita estudiar la época novohispana para reconocer sus grandezas y desmontar así los mitos negrolegendarios del régimen, que usa el indigenismo como cortina de humo.</p></div><blockquote class="pullquote">Alonso aprendió jugando y enseñó escribiendo.</blockquote><div class="art-foot"><span class="permalink">Enlace de este artículo: <a href="molina.html">https://tiestherido-create.github.io/restauraciones-y-rupturas/molina.html</a></span></div><nav class="prevnext" aria-label="Artículos vecinos"><a href="estoicismo.html"><span class="dir">← Anterior</span><span class="t">Crítica de la impotencia del estoicismo</span></a><a class="next" href="capitaspring.html"><span class="dir">Siguiente →</span><span class="t">Rascacielos primaveral. La belleza de CapitaSpring</span></a></nav></article><section class="more"><div class="sec-head"><h2>También en esta edición</h2><span><a class="readlink" href="index.html">Ver el sumario completo →</a></span></div><div class="grid"><article class="card"><figure><a href="masonica.html"><img src="masonica.jpg" alt="Grabado de un pórtico clásico con una balanza sobre un libro abierto"></a></figure><div class="body"><span class="cat">Política</span><h3><a href="masonica.html">La influencia masónica en la política actual</a></h3><p>Dos planos que conviene separar: la masonería, práctica discreta de las logias, y el masonismo, la ideología política que actuó en la Revolución francesa, en la ruptura de la monarquía hispánica y en las guerras civiles de México.</p><div class="foot"><span class="byline"><b>Columba Rico</b> · 16 min</span><a class="readlink" href="masonica.html">Leer →</a></div></div></article><article class="card"><figure><a href="ia-productiva.html"><img src="ia-productiva.jpg" alt="Grabado de un comercio de barrio en una calle española, con su tendero y una clienta"></a></figure><div class="body"><span class="cat">Economía</span><h3><a href="ia-productiva.html">Los retos productivos de la IA</a></h3><p>La inteligencia artificial promete producir más con menos. La pregunta decisiva es quién captura esa ganancia: la plataforma, la empresa o el trabajador.</p><div class="foot"><span class="byline"><b>Abel Murat</b> · 8 min</span><a class="readlink" href="ia-productiva.html">Leer →</a></div></div></article><article class="card"><figure><a href="educacion-casa.html"><img src="educacion-casa.jpg" alt="Grabado de una familia que educa en casa: padre y madre enseñan a su hijo en una mesa con libros abiertos y un globo terráqueo, junto a una ventana y una biblioteca"></a></figure><div class="body"><span class="cat">Educación</span><h3><a href="educacion-casa.html">El derecho a la educación en casa</a></h3><p>Educar en casa no es escapar de la escuela: es reclamar que la primera responsabilidad educativa pertenece a la familia.</p><div class="foot"><span class="byline"><b>Brenda Méndez</b> · 8 min</span><a class="readlink" href="educacion-casa.html">Leer →</a></div></div></article></div></section></main>
+<footer><div class="wrap"><div class="f-title">Restauraciones y Rupturas</div><div class="cols"><div><h4>La revista</h4><p style="margin:0;font-size:.95rem;max-width:44ch">Diórtosis: crítica y rectificación del presente. Edición fundacional, diciembre de 2026.</p></div><div><h4>Secciones</h4><ul><li><a href="index.html">Belleza</a></li><li><a href="index.html">Historia</a></li><li><a href="index.html">Filosofía</a></li><li><a href="index.html">Educación</a></li><li><a href="index.html">Economía</a></li><li><a href="index.html">Política</a></li><li><a href="recomendaciones.html">Recomendaciones</a></li></ul></div><div><h4>La edición</h4><ul><li><a href="editorial.html">Editorial</a></li><li><a href="quienes-somos.html">Quiénes somos</a></li><li><a href="index.html">Sumario del Nº 1</a></li></ul></div></div><div class="fine"><span>© 2026 Restauraciones y Rupturas</span><span>Los textos firmados son de sus autores.</span></div></div></footer>
+</body>
+</html>
